@@ -1,0 +1,219 @@
+{
+  "info": {
+    "_postman_id": "d0922317-cab4-428c-a171-73cca2c23571",
+    "name": "API-Ecommerce",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "15306828"
+  },
+  "item": [
+    {
+      "name": "Categorias",
+      "item": [
+        {
+          "name": "Listado de categorias",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://localhost:7271/api/Categories",
+              "protocol": "https",
+              "host": [
+                "localhost"
+              ],
+              "port": "7271",
+              "path": [
+                "api",
+                "Categories"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Obtener una categoria",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://localhost:7271/api/Categories/2",
+              "protocol": "https",
+              "host": [
+                "localhost"
+              ],
+              "port": "7271",
+              "path": [
+                "api",
+                "Categories",
+                "2"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Crear una categoria",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjIiLCJ1c2VybmFtZSI6InN0cmluZyIsInJvbGUiOiJzdHJpbmciLCJuYmYiOjE3NzI3NTkzMjIsImV4cCI6MTc3Mjc2NjUyMiwiaWF0IjoxNzcyNzU5MzIyfQ.yQa6iD3WJ5yGBgff-FwWDutaHqno8L1W1fyDzOC4Bk0",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Tecnologia\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://localhost:7271/api/Categories",
+              "protocol": "https",
+              "host": [
+                "localhost"
+              ],
+              "port": "7271",
+              "path": [
+                "api",
+                "Categories"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Borrar una cateogira",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://localhost:7271/api/Categories/9",
+              "protocol": "https",
+              "host": [
+                "localhost"
+              ],
+              "port": "7271",
+              "path": [
+                "api",
+                "Categories",
+                "9"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Actualizar una categoria",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://localhost:7271/api/Categories/9",
+              "protocol": "https",
+              "host": [
+                "localhost"
+              ],
+              "port": "7271",
+              "path": [
+                "api",
+                "Categories",
+                "9"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Usuarios",
+      "item": [
+        {
+          "name": "Creacion de usuarios",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"username\": \"string\",\r\n  \"name\": \"string\",\r\n  \"password\": \"string\",\r\n  \"role\": \"string\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://localhost:7271/api/Users",
+              "protocol": "https",
+              "host": [
+                "localhost"
+              ],
+              "port": "7271",
+              "path": [
+                "api",
+                "Users"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Acceso de usuario",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"username\": \"string\",\r\n  \"password\": \"string\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://localhost:7271/api/Users/login",
+              "protocol": "https",
+              "host": [
+                "localhost"
+              ],
+              "port": "7271",
+              "path": [
+                "api",
+                "Users",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
